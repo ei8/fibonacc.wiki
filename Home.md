@@ -1,3 +1,3 @@
 Welcome to the fibonacc wiki!
 
-Data Model
+[Data Model](https://github.com/ei8/fibonacc/wiki/Data-Model)
